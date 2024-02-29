@@ -2,6 +2,8 @@
 
   * [Installation Guide](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
   * [Models](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+    * [Direction](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
+    * [Location](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
   * [Abstractions](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
   * [Extension Methods](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
     * [PopMax<T>](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Tutorial-mode)
