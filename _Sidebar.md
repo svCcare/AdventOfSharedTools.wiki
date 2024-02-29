@@ -1,11 +1,12 @@
   * [Home](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
   * [Installation Guide](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-  * [Models](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-    * [Direction](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-    * [Location](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+## Models
+  * [Direction](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+  * [Location](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-  * [Extension Methods](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-    * [PopMax<T>](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-  * [Algorythms](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-    * [Flood](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+## Extension Methods
+  * [PopMax<T>](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+## Algorythms
+  * [Flood](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
