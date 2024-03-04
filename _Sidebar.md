@@ -1,4 +1,4 @@
-  ## [About](https://github.com/svCcare/AdventOfSharedTools/wiki/About)
+  ## [About](https://github.com/svCcare/AdventOfSharedTools/wiki)
 
   ## [Installation Guide](https://github.com/svCcare/AdventOfSharedTools/wiki/Installation-Guide)
 ## Models
