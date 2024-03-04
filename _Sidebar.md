@@ -1,6 +1,6 @@
   ## [Home](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-  ## [Installation Guide](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+  ## [Installation Guide](https://github.com/svCcare/AdventOfSharedTools/wiki/Installation-Guide)
 ## Models
   * [Direction](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
   * [Location](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
