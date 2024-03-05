@@ -1,5 +1,5 @@
 ### Description
-Contains two methods to read text from a file. By default, it is looking for "input.txt" file.
+Contains methods to read text from a file. By default, it is looking for "input.txt" file.
 
 ### Usage Example
 ```
