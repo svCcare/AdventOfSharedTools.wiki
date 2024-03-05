@@ -3,7 +3,7 @@ Contains two methods to read text from a file. By default, it is looking for "in
 
 ### Usage Example
 ```
-var fileReader = new FileReader(string path = "input.txt");
+var fileReader = new FileReader(); // or "myFile.txt" as a parameter
 var input = fileReader.ReadAll();
 ```
 
