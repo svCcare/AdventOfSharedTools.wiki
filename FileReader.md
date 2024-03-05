@@ -3,8 +3,11 @@ Contains two methods to read text from a file. By default, it is looking for "in
 
 ### Usage Example
 ```
-var fileReader = new FileReader(); // or "myFile.txt" as a parameter
+var fileReader = new FileReader();
 var input = fileReader.ReadAll();
+
+var customFileReader = new FileReader("myCustomFile.txt");
+var lines = fileReader.ReadLines();
 ```
 
 ### Parameters:
