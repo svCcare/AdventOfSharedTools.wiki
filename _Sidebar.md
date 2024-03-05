@@ -1,7 +1,8 @@
   ## [About](https://github.com/svCcare/AdventOfSharedTools/wiki)
 
   ## [Installation Guide](https://github.com/svCcare/AdventOfSharedTools/wiki/Installation-Guide)
-## Models
+## Classes
+  * [FileReader](https://github.com/svCcare/AdventOfSharedTools/wiki/FileReader)
   * [Direction](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
   * [Location](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Abstractions
