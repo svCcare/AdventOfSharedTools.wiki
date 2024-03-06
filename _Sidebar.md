@@ -9,5 +9,6 @@
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Extension Methods
   * [PopMax<T>](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+  * [WithIndex<T>](https://github.com/svCcare/AdventOfSharedTools/wiki/WithIndex)
 ## Algorythms
   * [Flood](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
