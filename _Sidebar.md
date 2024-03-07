@@ -10,6 +10,6 @@
 ## Extension Methods
   * [PopMax\<T>](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
   * [WithIndex\<T>](https://github.com/svCcare/AdventOfSharedTools/wiki/WithIndex)
-  * [ReplaceWhitespace](https://github.com/svCcare/AdventOfSharedTools/wiki/WithIndex)
+  * [ReplaceWhitespace](https://github.com/svCcare/AdventOfSharedTools/wiki/ReplaceWhitespace)
 ## Algorythms
   * [Flood](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
