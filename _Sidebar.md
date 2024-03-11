@@ -8,7 +8,7 @@
 ## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Extension Methods
-  * [PopMax\<T>](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+  * [PopMax\<T>](https://github.com/svCcare/AdventOfSharedTools/wiki/PopMax-T-)
   * [WithIndex\<T>](https://github.com/svCcare/AdventOfSharedTools/wiki/WithIndex)
   * [ReplaceWhitespace](https://github.com/svCcare/AdventOfSharedTools/wiki/ReplaceWhitespace)
 ## Algorythms
