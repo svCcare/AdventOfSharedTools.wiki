@@ -10,10 +10,10 @@ var customFileReader = new FileReader("myCustomFile.txt");
 var lines = fileReader.ReadLines();
 ```
 
-### Parameters:
+### Parameters
 `string path` - Resource path, by default it is set to "input.txt"
 
-### Methods:
+### Methods
 `public string ReadAll()`
 
 Reads entire resource and assigns output to a string variable.
