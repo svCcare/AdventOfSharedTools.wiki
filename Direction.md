@@ -10,7 +10,7 @@ Direction direction = DirectionMapper.FromChar(input);
 // direction is Direction.Up
 ```
 
-### Parameters:
+### Parameters
 `char input`
 
 Character which will be mapped to `Direction` object. 
