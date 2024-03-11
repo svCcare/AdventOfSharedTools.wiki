@@ -3,7 +3,7 @@
   ## [Installation Guide](https://github.com/svCcare/AdventOfSharedTools/wiki/Installation-Guide)
 ## Classes
   * [FileReader](https://github.com/svCcare/AdventOfSharedTools/wiki/FileReader)
-  * [Direction](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+  * [Direction](https://github.com/svCcare/AdventOfSharedTools/wiki/Direction)
   * [Location](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
