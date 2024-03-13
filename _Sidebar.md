@@ -4,7 +4,7 @@
 ## Classes
   * [FileReader](https://github.com/svCcare/AdventOfSharedTools/wiki/FileReader)
   * [Direction](https://github.com/svCcare/AdventOfSharedTools/wiki/Direction)
-  * [Location](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+  * [Location](https://github.com/svCcare/AdventOfSharedTools/wiki/Location)
 ## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Extension Methods
