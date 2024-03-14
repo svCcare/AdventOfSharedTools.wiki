@@ -59,6 +59,6 @@ None.
 
 
 # Plans for the future
-* Take care of object Immutability
+* Take care of object Immutability [Issue](https://github.com/svCcare/AdventOfSharedTools/issues/35)
 * Introduce boundaries of XY map, so Move/Jump methods will throw exception (or handle it as needed)
 * Support larger data types: Link to [Issue ](https://github.com/svCcare/AdventOfSharedTools/issues/34)
