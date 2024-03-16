@@ -5,6 +5,7 @@
   * [FileReader](https://github.com/svCcare/AdventOfSharedTools/wiki/FileReader)
   * [Direction](https://github.com/svCcare/AdventOfSharedTools/wiki/Direction)
   * [Location](https://github.com/svCcare/AdventOfSharedTools/wiki/Location)
+  * [UsefulDictionaries](https://github.com/svCcare/AdventOfSharedTools/wiki/UsefulDictionaries)
 ## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Extension Methods
