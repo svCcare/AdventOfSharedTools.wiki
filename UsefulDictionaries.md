@@ -11,4 +11,4 @@ int value = UsefulDictionaries.Numbers[myNumberString];
 As solution is based on built in `ReadOnlyDictionary<TKey, TValue`, expect the same behaviour - remember to check if given key exists using `.ContainsKey()` method.
 
 # Plans for the future
-Maybe give user possibility to add items to dictionaries in a runtime?
+* Maybe give user possibility to add items to dictionaries in a runtime?
