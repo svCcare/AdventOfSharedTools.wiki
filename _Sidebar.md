@@ -7,7 +7,7 @@
   * [Location](https://github.com/svCcare/AdventOfSharedTools/wiki/Location)
   * [UsefulDictionaries](https://github.com/svCcare/AdventOfSharedTools/wiki/UsefulDictionaries)
   * [CardType](https://github.com/svCcare/AdventOfSharedTools/wiki/CardType)
-  * [PokerHandResult](www.google.com)
+  * [PokerHandResult](https://github.com/svCcare/AdventOfSharedTools/wiki/PokerHandResult)
 ## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Extension Methods
