@@ -2,11 +2,16 @@
 
   ## [Installation Guide](https://github.com/svCcare/AdventOfSharedTools/wiki/Installation-Guide)
 ## Classes
+Utils
   * [FileReader](https://github.com/svCcare/AdventOfSharedTools/wiki/FileReader)
+  * [UsefulDictionaries](https://github.com/svCcare/AdventOfSharedTools/wiki/UsefulDictionaries)
+
+Navigation
   * [Direction](https://github.com/svCcare/AdventOfSharedTools/wiki/Direction)
   * [Location](https://github.com/svCcare/AdventOfSharedTools/wiki/Location)
-  * [UsefulDictionaries](https://github.com/svCcare/AdventOfSharedTools/wiki/UsefulDictionaries)
-***
+
+
+
   Cards
   * [Card](https://github.com/svCcare/AdventOfSharedTools/wiki/Card)
   * [CardType](https://github.com/svCcare/AdventOfSharedTools/wiki/CardType)
