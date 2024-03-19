@@ -21,4 +21,3 @@ RoyalFlush,
 ```
 
 # Plans for future
-  * Add mapping from set of cards that will output PokerHandResult. More in this [issue](https://github.com/svCcare/AdventOfSharedTools/issues/32).
