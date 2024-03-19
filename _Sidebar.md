@@ -10,7 +10,7 @@
   Cards
   * [Card](https://github.com/svCcare/AdventOfSharedTools/wiki/CardType)
   * [CardType](https://github.com/svCcare/AdventOfSharedTools/wiki/CardType)
-  * [CardShape](https://github.com/svCcare/AdventOfSharedTools/wiki/CardType)
+  * [CardShape](https://github.com/svCcare/AdventOfSharedTools/wiki/CardShape)
   * [PokerHandResult](https://github.com/svCcare/AdventOfSharedTools/wiki/PokerHandResult)
   * [PokerHandCalculator]()
 ## Abstractions
