@@ -1,33 +1,35 @@
 # Description
-Contains method to calculate hand in a poker game.
+Static class that contains method to calculate hand in a poker game.
 
 # Usage Example
 ```
 var setOfCards = [
-   new(CardType.Queen, CardShape.Heart), 
-new(CardType.Queen, CardShape.Heart), 
-new(CardType.Queen, CardShape.Heart), 
-new(CardType.Queen, CardShape.Heart), 
+   new(CardType.Ten, CardShape.Spade), 
+   new(CardType.Jack, CardShape.Spade),
+   new(CardType.Queen, CardShape.Spade),
+   new(CardType.King, CardShape.Spade),
+   new(CardType.Ace, CardShape.Spade),
 ];
-var fileReader = new FileReader();
-var input = fileReader.ReadAll();
-
-var customFileReader = new FileReader("myCustomFile.txt");
-var lines = fileReader.ReadLines();
+var result = PokerHandCalculator.Calculate(setOfCards);
+// result is PokerHandResult.RoyalFlush
 ```
 
-# Parameters
-`string path` - Resource path, by default it is set to "input.txt"
-
 # Methods
-`public string ReadAll()`
+`public static PokerHandResult Calculate(IEnumerable<Card> cards)`
 
-Reads entire resource and assigns output to a string variable.
+Calculates result of set of cards in a poker game.
 
-`public string ReadLines()`
+# Parameters
+`IEnumerable<Card> cards`
 
-Reads entire resource and assigns output to a array of strings - each representing seperate line from a resource.
+Set of 5 cards. In case of other count provided, exception is thrown.
 
 # Exceptions
-Uses methods from System.IO.File so all exceptions are described in Microsoft documentation
-https://learn.microsoft.com/en-us/dotnet/api/system.io.file.readalltext?view=net-8.0
+`ArgumentNullException`
+
+When parameter `cards` is null.
+
+`ArgumentException`
+
+Incorrect that is incorrect number of cards or illegal set (5 queens is impossible in legal game of poker).
+
