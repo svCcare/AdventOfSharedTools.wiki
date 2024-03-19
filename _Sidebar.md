@@ -12,7 +12,7 @@
   * [CardType](https://github.com/svCcare/AdventOfSharedTools/wiki/CardType)
   * [CardShape](https://github.com/svCcare/AdventOfSharedTools/wiki/CardShape)
   * [PokerHandResult](https://github.com/svCcare/AdventOfSharedTools/wiki/PokerHandResult)
-  * [PokerHandCalculator]()
+  * [PokerHandCalculator](https://github.com/svCcare/AdventOfSharedTools/wiki/PokerHandCalculator)
 ## Abstractions
   * [Abstractions](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 ## Extension Methods
