@@ -23,5 +23,4 @@ Reads entire resource and assigns output to a string variable.
 Reads entire resource and assigns output to a array of strings - each representing seperate line from a resource.
 
 # Exceptions
-Uses methods from System.IO.File so all exceptions are described in Microsoft documentation
-https://learn.microsoft.com/en-us/dotnet/api/system.io.file.readalltext?view=net-8.0
+Uses methods from System.IO.File so all exceptions are described in Microsoft documentation. Read More [here](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.readalltext?view=net-8.0).
