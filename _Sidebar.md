@@ -3,6 +3,7 @@
   ## [Installation Guide](https://github.com/svCcare/AdventOfSharedTools/wiki/Installation-Guide)
 ## Classes
 Utils
+  * [Printer](https://github.com/svCcare/AdventOfSharedTools/wiki/Printer)
   * [FileReader](https://github.com/svCcare/AdventOfSharedTools/wiki/FileReader)
   * [UsefulDictionaries](https://github.com/svCcare/AdventOfSharedTools/wiki/UsefulDictionaries)
 
