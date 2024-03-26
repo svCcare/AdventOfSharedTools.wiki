@@ -11,17 +11,45 @@ Printer.PrintResults(125125, 125082915, 4, 16);
 // prints "Result: 125082915 | Solved in: 16ms" to console
 ```
 
-# Parameters
-`string path` - Resource path, by default it is set to "input.txt"
-
 # Methods
-`public string ReadAll()`
+### PrintResult(int result)
+Prints single line containing information about result of a challenge.
 
-Reads entire resource and assigns output to a string variable.
+### Parameters
+| Type | Name | Description |
+| ---- | ------------- | ------------- |
+| int  | `result` | Result value to be printed |
 
-`public string ReadLines()`
+### Returns
+`void`
 
-Reads entire resource and assigns output to a array of strings - each representing seperate line from a resource.
+***
 
-# Exceptions
-Uses methods from System.IO.File so all exceptions are described in Microsoft documentation. Read More [here](https://learn.microsoft.com/en-us/dotnet/api/system.io.file.readalltext?view=net-8.0).
+### PrintResults(int resultPartOne = 0, int resultPartTwo = 0)
+Prints lines containing information about result of both parts.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ------------- | ------------- |
+| int  | `resultPartOne` | Result for part 1 of a challenge.  |
+| int  | `resultPartTwo` | Result for part 2 of a challenge.  |
+
+### Returns
+`void`
+
+***
+
+### PrintResults(int resultPartOne = 0, int resultPartTwo = 0, int timeElapsedPartOne = 0, int timeElapsedPartTwo = 0)
+Prints lines containing information about result of both parts.
+
+### Parameters
+| Type | Name | Description |
+| ---- | ------------- | ------------- |
+| int  | `resultPartOne` | Result for part 1 of a challenge.  |
+| int  | `resultPartTwo` | Result for part 2 of a challenge.  |
+| int  | `timeElapsedPartOne` | Time elapsed for part 1 of a challenge.  |
+| int  | `timeElapsedPartTwo ` | Time elapsed for part 2 of a challenge.  |
+
+### Returns
+`void`
+
