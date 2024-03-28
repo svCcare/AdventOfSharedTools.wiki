@@ -1,5 +1,5 @@
 # Description
-Contains useful methods to print messages to console.
+`Static class` that contains useful methods to print messages to console.
 
 # Usage Example
 ```
